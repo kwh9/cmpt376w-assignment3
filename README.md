@@ -1,11 +1,11 @@
 # LogLens - Record Counter
 
-LogLens is a local, command-line Python script for counting records in a CSV log file. The software scans your log, and outputs a number of matching records based on your chosen log level. This tutorial is useful for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. 
+LogLens is a local, command-line Python script for counting records in a CSV log file. The software reads your log, and outputs a number of matching records based on your chosen log level. This tutorial is useful for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. 
 
 ## Program Limitations
 
 * It reads but does **not** repair, rewrite, or otherwise modify the input CSV.
-* It does **not** transmit, upload, or store the input data outside the your computer.
+* It does **not** transmit, upload, or store the input data outside your computer.
 * It does **not** diagnose system failures.
 
 ## Requirements to run LogLens
@@ -14,7 +14,8 @@ LogLens is a local, command-line Python script for counting records in a CSV log
 * Windows, Mac, or Linux OS.
 * A CSV file containing logs.
 
-The program uses the Python standard library, therefore no third-party dependencies are needed.
+> [!NOTE]
+> The program uses the Python standard library, therefore no third-party dependencies are needed.
 
 ## Getting the program
 
@@ -25,12 +26,12 @@ The program uses the Python standard library, therefore no third-party dependenc
 
 For detailed installation instructions, see the [installation guide](docs/INSTALL.md). 
 
-## Input format requirements
+## Input log requirements
 
 * The input needs to be a CSV file. 
-* The CSV column headers named exactly `timestamp`, `level`, and `message`.
+* The CSV column headers need to be named exactly as follows `timestamp`, `level`, and `message`.
 
-For an example of correct log file formatting, see the [sample log](data/sample_logs.csv)
+For an example of correct log file formatting, see the [sample log](data/sample_logs.csv).
 
 ## Using the program
 
@@ -46,7 +47,7 @@ Expected result:
 Records matching ALL: 6
 ```
 
-> [!NOTE]
+> [!TIP]
 > Commands in examples use `python`. If this does not work, try using `python3` or `py` in place of `python`.
 
 When running the program, the `--file` argument is required, followed by the name of a valid file.
@@ -66,9 +67,9 @@ Records matching ERROR: 2
 ```
 
 > [!IMPORTANT]
-> Ensure when running a command that the log level is uppercase (eg. ERROR)
+> When running a command, ensure that the log level is uppercase (eg. ERROR)
 
-To get started counting records in your own log replace `sample_logs` in one of the above tests with the name of your log.
+To get started counting records in your own log, replace `sample_logs` in one of the above tests with the name of your log.
 
 To see valid command-line options:
 
